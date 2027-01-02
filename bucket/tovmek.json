@@ -1,12 +1,12 @@
 {
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Fast, zero-LLM, deterministic structural diff analyzer",
   "homepage": "https://github.com/a209m/Tovmek",
   "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/a209m/Tovmek/releases/download/v0.4.0/tovmek-v0.4.0-x86_64-pc-windows-msvc.zip",
-      "hash": "aeb173961278d5d2f0b2ebd2a801cd47f030fab10cbb3479ced22cddac8708e4"
+      "url": "https://github.com/a209m/Tovmek/releases/download/v0.4.1/tovmek-v0.4.1-x86_64-pc-windows-msvc.zip",
+      "hash": "f7858b8c01aa48945cb7da45614af04310e2d02bfbc5e272e760c380d5b6d644"
     }
   },
   "bin": "tovmek.exe",
